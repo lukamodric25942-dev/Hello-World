@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8" />
+<title>GlassBadge 最终版</title>
+<style>
+  body { font-family: sans-serif; background: #eef2f7; padding: 24px; }
+  .card {
+    position: relative; display: inline-block;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: #fff; border-radius: 16px; padding: 28px 36px;
+    box-shadow: 0 10px 30px rgba(99,102,241,.35);
+    margin: 20px;
+  }
+  .card h3 { margin: 0 0 6px; }
+  .card p { margin: 0; opacity: .85; }
+  .marker { color: #888; font-size: 12px; margin-bottom: 16px; }
+  .err { color: #c00; font-size: 14px; }
+</style>
+</head>
+<body>
+  <div class="marker">最终版 — 下面应该出现两张紫色卡片</div>
+  <div id="app"></div>
+  <div id="err" class="err"></div>
+
+  <script>
